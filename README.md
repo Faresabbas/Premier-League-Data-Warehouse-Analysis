@@ -1,4 +1,4 @@
-# ⚽ Premier-Leage-Data-Warehouse-Analysis
+# Premier League Data Warehouse Analysis
 
 ## 📌 Project Overview
 A complete Football Data Warehouse built in SQL Server, including professional ETL, relationship design, and SQL-based analytical reporting. The project extracts insights related to player performance, team efficiency, salary distribution, and match outcomes.
